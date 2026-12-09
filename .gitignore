@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.bak
+*_eski.py
+build/
+install/
+log/
+.venv/
+.vscode/
+*.save
