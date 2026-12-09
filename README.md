@@ -80,7 +80,7 @@ python3-colcon-common-extensions python3-matplotlib
 mkdir -p ~/ay_yildiz_ws/src
 cd ~/ay_yildiz_ws/src
 
-git clone https://github.com/msudenur/HUMA-ROS2-Ay-Yildiz.git ay_yildiz
+git clone https://github.com/msudenur/HUMA-Ros2-Ay-Yildiz-.git ay_yildiz
 ```
 
 ### 4. Workspace Derleme
