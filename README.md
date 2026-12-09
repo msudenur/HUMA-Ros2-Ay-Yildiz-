@@ -1,4 +1,4 @@
-# ROS 2 Ay-Yıldız Gemi Simülasyonu
+# HUMA - ROS 2 Ay-Yıldız Gemi Simülasyonu
 
 ## Proje Hakkında
 
